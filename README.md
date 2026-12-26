@@ -34,3 +34,6 @@ APK output: `app/build/outputs/apk/debug/app-debug.apk`
 ## Notes
 - Package/application ID: `com.sentinel` (internal identifier; display name is **ResQ**).
 - Some features (SMS/location/calls/notifications) depend on granted permissions and device capabilities.
+
+## License
+See [LICENSE](LICENSE).
