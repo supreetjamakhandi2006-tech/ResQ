@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="database" path="sentinel.db" />
+    <exclude domain="database" path="sentinel.db-wal" />
+    <exclude domain="database" path="sentinel.db-shm" />
+    <exclude domain="file" path="datastore/sentinel_preferences.preferences_pb" />
+</full-backup-content>

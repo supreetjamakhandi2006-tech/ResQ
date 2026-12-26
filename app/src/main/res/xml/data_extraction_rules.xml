@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="sentinel.db" />
+        <exclude domain="database" path="sentinel.db-wal" />
+        <exclude domain="database" path="sentinel.db-shm" />
+        <exclude domain="file" path="datastore/sentinel_preferences.preferences_pb" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="database" path="sentinel.db" />
+        <exclude domain="database" path="sentinel.db-wal" />
+        <exclude domain="database" path="sentinel.db-shm" />
+        <exclude domain="file" path="datastore/sentinel_preferences.preferences_pb" />
+    </device-transfer>
+</data-extraction-rules>

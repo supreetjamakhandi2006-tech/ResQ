@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Sentinel" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/sentinel_deep_blue</item>
+        <item name="android:windowBackground">@color/sentinel_white</item>
+    </style>
+
+    <style name="Theme.Sentinel.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/sentinel_deep_blue</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Sentinel</item>
+    </style>
+
+</resources>
